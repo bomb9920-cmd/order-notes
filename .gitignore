@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars
+.firebase/
+.claude/
+*.log
+.env*
+.dev.vars*
+.DS_Store
+desktop.ini

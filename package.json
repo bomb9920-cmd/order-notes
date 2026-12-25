@@ -1,0 +1,14 @@
+{
+  "name": "order-notes",
+  "version": "1.0.0",
+  "description": "Order & Meeting Notes - Cloudflare Worker + D1, Lao/English",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --port 8791",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute order-notes-db --remote --file=schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.165.0"
+  }
+}
